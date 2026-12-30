@@ -1,5 +1,12 @@
 # @izumisy/mcp-duckdb-memory-server
 
+## 1.1.11
+
+### Patch Changes
+
+- 7ae4cc4: Updated [fuse.js](https://www.npmjs.com/package/fuse.js) (^7.1.0 -> ^7.3.0)
+- 818febe: Updated [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) (^1.26.0 -> ^1.29.0)
+
 ## 1.1.10
 
 ### Patch Changes
